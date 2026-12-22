@@ -16,8 +16,8 @@ Il est développé par un monteur vidéo, à partir de ses besoins de tous les j
 
 | | Fichier | Compatible |
 |---|---|---|
-| **Mac** | [`Jarvis-0.6.1-mac.zip`](../../releases/latest) | Puces Apple (M1 et plus récent), pas les Mac Intel |
-| **Windows** | [`Jarvis-Setup-0.6.1.exe`](../../releases/latest) | Windows 10 et 11, 64 bits |
+| **Mac** | [`Jarvis-0.6.2-mac.zip`](../../releases/latest) | Puces Apple (M1 et plus récent), pas les Mac Intel |
+| **Windows** | [`Jarvis-Setup-0.6.2.exe`](../../releases/latest) | Windows 10 et 11, 64 bits |
 
 La version Windows est toute récente et n'a pas encore été testée sur un vrai PC : essaie-la d'abord sur des copies, pas sur tes seuls originaux.
 
@@ -61,7 +61,7 @@ xattr -cr /Applications/Jarvis.app
 
 ## Installer sur Windows
 
-1. Lance `Jarvis-Setup-0.6.1.exe`.
+1. Lance `Jarvis-Setup-0.6.2.exe`.
 2. Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis **Exécuter quand même**. L'app n'est pas signée.
 
 L'installation se fait dans ton profil, sans droits administrateur.
