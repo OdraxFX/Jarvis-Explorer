@@ -16,8 +16,8 @@ Il est développé par un monteur vidéo, à partir de ses besoins de tous les j
 
 | | Fichier | Compatible |
 |---|---|---|
-| **Mac** | [`Jarvis-0.6.3-mac.zip`](../../releases/latest) | Puces Apple (M1 et plus récent), pas les Mac Intel |
-| **Windows** | [`Jarvis-Setup-0.6.3.exe`](../../releases/latest) | Windows 10 et 11, 64 bits |
+| **Mac** | [Dernière version, fichier `mac.zip`](../../releases/latest) | Puces Apple (M1 et plus récent), pas les Mac Intel |
+| **Windows** | [Dernière version, fichier `Setup.exe`](../../releases/latest) | Windows 10 et 11, 64 bits |
 
 La version Windows est toute récente et n'a pas encore été testée sur un vrai PC : essaie-la d'abord sur des copies, pas sur tes seuls originaux.
 
@@ -30,13 +30,16 @@ La version Windows est toute récente et n'a pas encore été testée sur un vra
 
 **Connaître ses fichiers**
 - Vidéo : codec, 4:2:2 ou 4:2:0, cadence, ralenti, débit, timecode
-- Caméra Sony : appareil, objectif et profil S-Log
+- Couleur : profil (S-Log3, Rec.709…), gamut et LUT de la caméra
+- Caméra Sony : appareil, objectif, ISO, vitesse, ouverture et balance des blancs, même sans les fichiers XML
+- Sur un dossier entier : tous les réglages comptés, pour repérer le clip différent des autres
 - Photo : ouverture, vitesse, ISO, focale
 
 **Organiser ses projets**
 - Étiquettes En cours, À valider, Validé et Archivé
 - Onglets, accès rapide, et chaque dossier garde son affichage et son tri
 - Renommage direct sur le fichier, un par un ou par lot, avec annulation
+- Clic droit complet, avec symboles et couleurs
 
 **Copier sans stress**
 - Courbe de vitesse, temps restant, pause et file d'attente
@@ -61,7 +64,7 @@ xattr -cr /Applications/Jarvis.app
 
 ## Installer sur Windows
 
-1. Lance `Jarvis-Setup-0.6.3.exe`.
+1. Lance le fichier `Jarvis-Setup` téléchargé.
 2. Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis **Exécuter quand même**. L'app n'est pas signée.
 
 L'installation se fait dans ton profil, sans droits administrateur.
